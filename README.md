@@ -7,7 +7,9 @@ After I graduate from college, I will be starting a full time position at United
 I'm extremely passionate about everything related to the field of programming, especially system security and concurrency. My internships at both CVS and United have revealed my love of Cloud Engineering, and being able to integrate multiple moving parts to create something useful, automated, and efficient. I’m super excited to connect with everyone and anyone!
 
 💬 Languages: C/C++, Java, Python, MySQL, React Native, F#
+
 📚 Relevant Course Work: Mobile App Development, OS, Concurrency (Java), Compilers, Networking, Secure Systems
+
 📫 Contact me: danaher.bridget@gmail.com
 
 
